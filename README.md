@@ -4,6 +4,10 @@ A self-hosted web application for managing and visualizing home lab infrastructu
 
 ![Home Lab Hub Screenshot](docs/screenshot.png)
 
+## Fork: LAN discovery
+
+This fork adds automatic LAN discovery (devices identified by MAC, IPv4/IPv6 addresses, switch port topology) and a LAN map. See [docs/deploy-proxmox-lxc.md](docs/deploy-proxmox-lxc.md) to deploy it on Proxmox with host networking. API: `/api/devices` (`?q=` searches alias, hostname, MAC, IP and vendor) and `/api/devices/tree`.
+
 ## Features
 
 - **Inventory Management** — Full CRUD for hardware, VMs, apps/services, storage, networks, shares, and miscellaneous items

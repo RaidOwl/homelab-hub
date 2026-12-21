@@ -8,6 +8,7 @@ from .share import Share
 from .network import Network, NetworkMember
 from .misc import Misc
 from .map_layout import MapLayout, MapEdge, Relationship
+from .device import Device, DeviceAddress
 
 __all__ = [
     "db",
@@ -24,4 +25,6 @@ __all__ = [
     "MapLayout",
     "MapEdge",
     "Relationship",
+    "Device",
+    "DeviceAddress",
 ]

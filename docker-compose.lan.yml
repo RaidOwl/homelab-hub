@@ -1,0 +1,17 @@
+# Despliegue para el descubrimiento de la LAN (LXC o VM en Proxmox).
+# network_mode: host es necesario para que los escaneos ARP/NDP vean la red real
+# y no la red interna de Docker. NET_RAW/NET_ADMIN permiten enviar paquetes ARP y NDP.
+services:
+  homelab-hub:
+    build: .
+    image: homelab-hub-lan:latest
+    container_name: homelab-hub
+    network_mode: host
+    cap_add:
+      - NET_RAW
+      - NET_ADMIN
+    environment:
+      - TZ=Europe/Madrid
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
